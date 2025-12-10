@@ -1,0 +1,91 @@
+# === Node.js (client/) ===
+client/node_modules/
+client/dist/
+client/.vite/
+client/.env
+client/.env.*
+!client/.env.example
+client/.DS_Store
+client/.next/
+client/.cache/
+client/.parcel-cache/
+client/yarn.lock
+client/pnpm-lock.yaml
+
+# === Python (server/) ===
+server/venv/
+server/.env
+server/.env.*
+!server/.env.example
+server/__pycache__/
+server/.mypy_cache/
+server/.pytest_cache/
+server/.vscode/
+server/.idea/
+server/*.sqlite3
+server/*.db
+.python-version
+
+# === PostgreSQL ===
+# server/*.sql
+
+# === Environment (global) ===
+.env
+.env.*
+!.env.example
+
+# === Logs ===
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# === Coverage / Reports ===
+coverage/
+.nyc_output/
+htmlcov/
+.tox/
+.nox/
+.coverage*
+.cache
+
+# === IDE/editor settings ===
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Jupyter & IPython ===
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# === PyInstaller / PyBuilder / Cython ===
+*.manifest
+*.spec
+.pybuilder/
+target/
+cython_debug/
+
+# === Misc ===
+*.tgz
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+develop-eggs/
+lib/
+lib64/
+build/
+dist/
+share/python-wheels/

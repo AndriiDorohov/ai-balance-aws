@@ -1,0 +1,149 @@
+.wrapper {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 400px;
+    margin: 8rem auto;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    background-color: #fff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.headerBox {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+    background: transparent;
+    font-family: "Quicksand", "Segoe UI", sans-serif;
+}
+.title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    text-align: left;
+}
+
+.label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #555;
+    font-size: 1rem;
+    text-align: left;
+}
+
+.input {
+    margin-top: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.input:focus {
+    border-color: #4f46e5;
+    outline: none;
+    box-shadow: 0 0 5px rgba(79, 70, 229, 0.4);
+}
+
+.passwordWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.eyeButton {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #666;
+    display: flex;
+    align-items: center;
+}
+
+.eyeButton:hover {
+    color: #000;
+}
+
+.button {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    background-color: #b3ece5;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0d9488;
+}
+
+.registerText {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1rem;
+    color: #444;
+}
+
+.link {
+    color: #2dd4bf;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.link:hover {
+    color: #0d9488;
+    text-decoration: underline;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: 600;
+    text-align: center;
+    margin-top: -0.5rem;
+}
+
+.resendText {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.resendLink {
+    background: none;
+    border: none;
+    color: #2dd4bf;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 0.95rem;
+    padding: 0;
+}
+
+.resendLink:hover {
+    color: #0d9488;
+}

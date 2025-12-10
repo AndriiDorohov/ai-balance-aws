@@ -1,0 +1,146 @@
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 400px;
+    margin: 8rem auto;
+    padding: 2rem;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #555;
+    font-size: 1rem;
+}
+
+.input {
+    margin-top: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 1rem;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.input:focus {
+    border-color: #4f46e5;
+    outline: none;
+    box-shadow: 0 0 5px rgba(79, 70, 229, 0.4);
+}
+
+.error {
+    color: #dc2626;
+    font-weight: 600;
+    text-align: center;
+    margin-top: -0.5rem;
+}
+
+.button {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    background-color: #b3ece5;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0d9488;
+}
+
+.subtitle {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.verificationText {
+    font-size: 1rem;
+    color: #475569;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.email {
+    display: inline-block;
+    margin: 0.5rem 0;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.resendWrapper {
+    text-align: center;
+    font-size: 1rem;
+    color: #334155;
+    margin-bottom: 2rem;
+}
+
+.resendButton {
+    background: none;
+    border: none;
+    color: #2dd4bf;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+    padding-left: 0.4rem;
+}
+
+.resendButton:hover {
+    color: #0d9488;
+}
+
+.loginText {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1rem;
+    color: #444;
+}
+
+.loginLink {
+    color: #2dd4bf;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 0.4rem;
+    transition: color 0.3s ease;
+}
+
+.loginLink:hover {
+    color: #0d9488;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

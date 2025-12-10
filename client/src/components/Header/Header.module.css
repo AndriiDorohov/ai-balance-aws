@@ -1,0 +1,133 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background-color: #f3f0ff;
+    color: #7f5af0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 16px;
+    font-family: "Segoe UI", sans-serif;
+    transition: all 0.3s ease;
+}
+.logo {
+    font-family: "Rubik", sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+    color: #7f5af0;
+    text-shadow: 0 0 5px rgba(127, 90, 240, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.logo:hover {
+    color: #9f7aea;
+    text-shadow:
+        0 0 6px #9f7aea,
+        0 0 12px #cbb2ff;
+}
+
+.nav button {
+    background: none;
+    border: none;
+    margin-left: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: #b388eb;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
+}
+
+.nav button:hover {
+    color: #da70d6;
+    text-shadow:
+        0 0 6px #da70d6,
+        0 0 12px #da70d6;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+.nav button.active {
+    color: #b388eb;
+    font-weight: 700;
+    border-bottom: 2px solid #b388eb;
+    transition:
+        color 0.3s ease,
+        border-bottom 0.3s ease;
+    background: none;
+}
+
+.account {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #4f46e5;
+    padding-left: 0.5rem;
+}
+
+.walletBtn {
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.walletBtn:hover {
+    background: #ebe4ff;
+}
+.accountBtn {
+    background: none;
+    border: none;
+    color: #7f5af0;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left: 1rem;
+    font-family: monospace;
+    transition: color 0.3s ease;
+}
+
+.accountBtn:hover {
+    color: #9f7aea;
+}
+
+.shrink {
+    padding: 0.1rem 1rem;
+    background-color: #ebe4ff;
+}
+
+.shrink .logo {
+    font-size: 1.2rem;
+}
+
+.shrink .nav button {
+    font-size: 0.9rem;
+}
+
+.active {
+    color: #4f46e5;
+    font-weight: 700;
+    border-bottom: 2px solid #4f46e5;
+    transition:
+        color 0.3s ease,
+        border-bottom 0.3s ease;
+}
+.disabled {
+    opacity: 0.4;
+    pointer-events: none;
+    cursor: default;
+}
